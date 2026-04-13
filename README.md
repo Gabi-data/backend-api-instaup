@@ -1,4 +1,4 @@
-# 🚀 Backend API - Instaup
+# 🚀 API REST 
 
 API REST desenvolvida com Node.js e Express para gerenciamento de usuários, com operações completas de CRUD.
 
